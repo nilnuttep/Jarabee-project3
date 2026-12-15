@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "selected": "a911c984-c12c-4570-8e22-9778f73b79e3",
+  "trips": [
+    {
+      "id": "d219352a-da90-45b1-95ad-dbaf0b6e04d4",
+      "name": "ทริปตัวอย่าง",
+      "destination": "",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "people": [
+        {
+          "id": "98fefe5e-8944-4f8a-bb14-253255f28d0a",
+          "name": "ฉัน"
+        }
+      ],
+      "plans": [],
+      "expenses": []
+    },
+    {
+      "id": "a911c984-c12c-4570-8e22-9778f73b79e3",
+      "name": "๋Japan 2027",
+      "destination": "โตเกียว",
+      "start": "2027-01-01",
+      "end": "2027-01-08",
+      "people": [
+        {
+          "id": "ecdc32be-77bb-475b-bf1e-00a5ae791bef",
+          "name": "จา"
+        },
+        {
+          "id": "3755dac6-af6c-4fe9-bb32-074fd98c9418",
+          "name": "Pook"
+        },
+        {
+          "id": "57e3d144-14e4-48e8-b3a9-7484abc9e321",
+          "name": "แก้ม"
+        },
+        {
+          "id": "f859eb79-decf-4bd1-9b2d-c38b6149c9cf",
+          "name": "มะโหนก"
+        },
+        {
+          "id": "056e2b01-8d46-4016-9241-931204b0ecca",
+          "name": "ดาว"
+        },
+        {
+          "id": "cdeba67d-1f78-4778-8b72-9e2dd162ffcd",
+          "name": "ใบพลู"
+        },
+        {
+          "id": "a3dba23e-59c5-464d-8cb9-c85c03fe4722",
+          "name": "หนึ่ว"
+        }
+      ],
+      "plans": [
+        {
+          "id": "8f981603-2dc7-4b19-870c-e272a94d3f40",
+          "title": "ขึ้นเครื่องจากไทย",
+          "date": "2027-01-01",
+          "time": "23:09",
+          "place": "ดอนเมือง",
+          "budget": 0,
+          "notes": ""
+        }
+      ],
+      "expenses": [
+        {
+          "id": "393e93d9-a5d3-4164-bec3-8c3d68947573",
+          "title": "ค่าตั๋วเครื่องบิน",
+          "date": "2027-01-01",
+          "amount": 100000,
+          "category": "เดินทาง",
+          "paidBy": "ecdc32be-77bb-475b-bf1e-00a5ae791bef",
+          "sharedWith": [
+            "ecdc32be-77bb-475b-bf1e-00a5ae791bef",
+            "3755dac6-af6c-4fe9-bb32-074fd98c9418",
+            "57e3d144-14e4-48e8-b3a9-7484abc9e321",
+            "f859eb79-decf-4bd1-9b2d-c38b6149c9cf",
+            "056e2b01-8d46-4016-9241-931204b0ecca",
+            "cdeba67d-1f78-4778-8b72-9e2dd162ffcd",
+            "a3dba23e-59c5-464d-8cb9-c85c03fe4722"
+          ],
+          "notes": ""
+        },
+        {
+          "id": "278ee4ec-8894-4b48-b24e-e6e81a816825",
+          "title": "ค่าอาหาร",
+          "date": "2027-01-02",
+          "amount": 2000,
+          "category": "อาหาร",
+          "paidBy": "ecdc32be-77bb-475b-bf1e-00a5ae791bef",
+          "sharedWith": [
+            "ecdc32be-77bb-475b-bf1e-00a5ae791bef",
+            "3755dac6-af6c-4fe9-bb32-074fd98c9418",
+            "57e3d144-14e4-48e8-b3a9-7484abc9e321",
+            "f859eb79-decf-4bd1-9b2d-c38b6149c9cf",
+            "056e2b01-8d46-4016-9241-931204b0ecca",
+            "cdeba67d-1f78-4778-8b72-9e2dd162ffcd",
+            "a3dba23e-59c5-464d-8cb9-c85c03fe4722"
+          ],
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}
